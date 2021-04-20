@@ -1,0 +1,5 @@
+- [Move main html styles to base scss](https://github.com/gagahpangeran/gagahpangeran.com/pull/123)
+- [Change PageNav to more generic](https://github.com/gagahpangeran/gagahpangeran.com/pull/124)
+- [Simplify `createPaginatedPageData` function](https://github.com/gagahpangeran/gagahpangeran.com/pull/125)
+- [Move blog posts into `blog` subfolder inside `content`](https://github.com/gagahpangeran/gagahpangeran.com/pull/122)
+- [Add changelog pages](https://github.com/gagahpangeran/gagahpangeran.com/pull/126)
