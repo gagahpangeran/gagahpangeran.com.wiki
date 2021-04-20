@@ -3,3 +3,4 @@
 - [Simplify `createPaginatedPageData` function](https://github.com/gagahpangeran/gagahpangeran.com/pull/125)
 - [Move blog posts into `blog` subfolder inside `content`](https://github.com/gagahpangeran/gagahpangeran.com/pull/122)
 - [Add changelog pages](https://github.com/gagahpangeran/gagahpangeran.com/pull/126)
+- [Add changelog workflow to add new changelog](https://github.com/gagahpangeran/gagahpangeran.com/pull/127)
