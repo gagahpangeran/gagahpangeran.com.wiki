@@ -5,5 +5,5 @@
 - [Add changelog pages](https://github.com/gagahpangeran/gagahpangeran.com/pull/126)
 - [Add changelog workflow to add new changelog](https://github.com/gagahpangeran/gagahpangeran.com/pull/127)
 - [Change file directory in changelog workflow](https://github.com/gagahpangeran/gagahpangeran.com/pull/128)
-- [Update and deploy content only when there's  label](https://github.com/gagahpangeran/gagahpangeran.com/pull/129)
-- [Add workflow when create PR changing  directory](https://github.com/gagahpangeran/gagahpangeran.com/pull/130)
+- [Update and deploy content only when there's `update-content` label](https://github.com/gagahpangeran/gagahpangeran.com/pull/129)
+- [Add workflow when create PR changing `content` directory](https://github.com/gagahpangeran/gagahpangeran.com/pull/130)
