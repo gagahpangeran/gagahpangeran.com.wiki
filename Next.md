@@ -10,3 +10,4 @@
 - [Change double quote to single quote in changelog workflow](https://github.com/gagahpangeran/gagahpangeran.com/pull/133)
 - [Merge lint and test workflow](https://github.com/gagahpangeran/gagahpangeran.com/pull/134)
 - [Change release workflow to include new changelog update](https://github.com/gagahpangeran/gagahpangeran.com/pull/131)
+- [Update dependencies](https://github.com/gagahpangeran/gagahpangeran.com/pull/132)
