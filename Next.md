@@ -7,3 +7,4 @@
 - [Change file directory in changelog workflow](https://github.com/gagahpangeran/gagahpangeran.com/pull/128)
 - [Update and deploy content only when there's `update-content` label](https://github.com/gagahpangeran/gagahpangeran.com/pull/129)
 - [Add workflow when create PR changing `content` directory](https://github.com/gagahpangeran/gagahpangeran.com/pull/130)
+- [Change double quote to single quote in changelog workflow](https://github.com/gagahpangeran/gagahpangeran.com/pull/133)
