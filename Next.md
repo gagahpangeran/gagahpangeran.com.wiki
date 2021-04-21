@@ -11,3 +11,4 @@
 - [Merge lint and test workflow](https://github.com/gagahpangeran/gagahpangeran.com/pull/134)
 - [Change release workflow to include new changelog update](https://github.com/gagahpangeran/gagahpangeran.com/pull/131)
 - [Update dependencies](https://github.com/gagahpangeran/gagahpangeran.com/pull/132)
+- [Add `PageNav` default background and mack it sticky at bottom page](https://github.com/gagahpangeran/gagahpangeran.com/pull/135)
