@@ -12,3 +12,4 @@
 - [Change release workflow to include new changelog update](https://github.com/gagahpangeran/gagahpangeran.com/pull/131)
 - [Update dependencies](https://github.com/gagahpangeran/gagahpangeran.com/pull/132)
 - [Add `PageNav` default background and mack it sticky at bottom page](https://github.com/gagahpangeran/gagahpangeran.com/pull/135)
+- [Filter out changelog next in changelog page](https://github.com/gagahpangeran/gagahpangeran.com/pull/136)
