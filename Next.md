@@ -1,1 +1,2 @@
 - [Update dependencies](https://github.com/gagahpangeran/gagahpangeran.com/pull/144)
+- [Add class modifiers utils function](https://github.com/gagahpangeran/gagahpangeran.com/pull/146)
