@@ -1,0 +1,1 @@
+- [Fix incorrect path in post language label](https://github.com/gagahpangeran/gagahpangeran.com/pull/150)
