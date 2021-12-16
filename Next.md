@@ -1,2 +1,3 @@
 - [Fix incorrect path in post language label](https://github.com/gagahpangeran/gagahpangeran.com/pull/150)
 - [Update dependencies](https://github.com/gagahpangeran/gagahpangeran.com/pull/151)
+- [Use quote string in markdown frontmatter](https://github.com/gagahpangeran/gagahpangeran.com/pull/156)
