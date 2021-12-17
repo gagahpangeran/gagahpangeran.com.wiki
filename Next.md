@@ -1,0 +1,1 @@
+- [Throw error when some data are invalid](https://github.com/gagahpangeran/gagahpangeran.com/pull/160)
