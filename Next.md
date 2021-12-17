@@ -1,1 +1,2 @@
 - [Throw error when some data are invalid](https://github.com/gagahpangeran/gagahpangeran.com/pull/160)
+- [Use first paragraph as post description](https://github.com/gagahpangeran/gagahpangeran.com/pull/161)
