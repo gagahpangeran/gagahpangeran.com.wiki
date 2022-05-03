@@ -1,1 +1,2 @@
 - [Update dependencies](https://github.com/gagahpangeran/gagahpangeran.com/pull/162)
+- [Update gatsby to v4](https://github.com/gagahpangeran/gagahpangeran.com/pull/163)
