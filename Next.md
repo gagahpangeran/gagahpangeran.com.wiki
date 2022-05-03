@@ -1,2 +1,3 @@
 - [Update dependencies](https://github.com/gagahpangeran/gagahpangeran.com/pull/162)
 - [Update gatsby to v4](https://github.com/gagahpangeran/gagahpangeran.com/pull/163)
+- [Change share button to use navigator clipboard](https://github.com/gagahpangeran/gagahpangeran.com/pull/165)
