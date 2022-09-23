@@ -3,3 +3,4 @@
 - [Update React 18](https://github.com/gagahpangeran/gagahpangeran.com/pull/182)
 - [Update testing library](https://github.com/gagahpangeran/gagahpangeran.com/pull/183)
 - [Clean up gatsby files](https://github.com/gagahpangeran/gagahpangeran.com/pull/186)
+- [Update tsconfig to use esnext](https://github.com/gagahpangeran/gagahpangeran.com/pull/187)
