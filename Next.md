@@ -4,3 +4,4 @@
 - [Update testing library](https://github.com/gagahpangeran/gagahpangeran.com/pull/183)
 - [Clean up gatsby files](https://github.com/gagahpangeran/gagahpangeran.com/pull/186)
 - [Update tsconfig to use esnext](https://github.com/gagahpangeran/gagahpangeran.com/pull/187)
+- [Add clean command in package json](https://github.com/gagahpangeran/gagahpangeran.com/pull/194)
