@@ -8,3 +8,4 @@
 - [Fix possible undefined in gatsby node](https://github.com/gagahpangeran/gagahpangeran.com/pull/198)
 - [Minor revamp blog page](https://github.com/gagahpangeran/gagahpangeran.com/pull/199)
 - [Add new post with very long title](https://github.com/gagahpangeran/gagahpangeran.com/pull/200)
+- [Fix missing thumbnail in og header metadata](https://github.com/gagahpangeran/gagahpangeran.com/pull/201)
