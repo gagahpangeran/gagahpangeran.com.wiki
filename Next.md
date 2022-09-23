@@ -1,2 +1,3 @@
 - [Replace newline with space in post description](https://github.com/gagahpangeran/gagahpangeran.com/pull/205)
 - [Add src in twitter image metadata](https://github.com/gagahpangeran/gagahpangeran.com/pull/206)
+- [Better share button UX](https://github.com/gagahpangeran/gagahpangeran.com/pull/207)
