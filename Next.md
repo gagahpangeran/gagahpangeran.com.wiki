@@ -6,3 +6,4 @@
 - [Update tsconfig to use esnext](https://github.com/gagahpangeran/gagahpangeran.com/pull/187)
 - [Add clean command in package json](https://github.com/gagahpangeran/gagahpangeran.com/pull/194)
 - [Fix possible undefined in gatsby node](https://github.com/gagahpangeran/gagahpangeran.com/pull/198)
+- [Minor revamp blog page](https://github.com/gagahpangeran/gagahpangeran.com/pull/199)
