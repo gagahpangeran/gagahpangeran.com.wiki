@@ -3,3 +3,4 @@
 - [Better share button UX](https://github.com/gagahpangeran/gagahpangeran.com/pull/207)
 - [Update dependencies](https://github.com/gagahpangeran/gagahpangeran.com/pull/208)
 - [Use native gatsby graphql typegen](https://github.com/gagahpangeran/gagahpangeran.com/pull/209)
+- [Use gatsby Head to replace react helmet](https://github.com/gagahpangeran/gagahpangeran.com/pull/210)
