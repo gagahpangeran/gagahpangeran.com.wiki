@@ -2,3 +2,4 @@
 - [Add src in twitter image metadata](https://github.com/gagahpangeran/gagahpangeran.com/pull/206)
 - [Better share button UX](https://github.com/gagahpangeran/gagahpangeran.com/pull/207)
 - [Update dependencies](https://github.com/gagahpangeran/gagahpangeran.com/pull/208)
+- [Use native gatsby graphql typegen](https://github.com/gagahpangeran/gagahpangeran.com/pull/209)
