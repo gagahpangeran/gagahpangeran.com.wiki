@@ -1,7 +1,0 @@
-- [Replace newline with space in post description](https://github.com/gagahpangeran/gagahpangeran.com/pull/205)
-- [Add src in twitter image metadata](https://github.com/gagahpangeran/gagahpangeran.com/pull/206)
-- [Better share button UX](https://github.com/gagahpangeran/gagahpangeran.com/pull/207)
-- [Update dependencies](https://github.com/gagahpangeran/gagahpangeran.com/pull/208)
-- [Use native gatsby graphql typegen](https://github.com/gagahpangeran/gagahpangeran.com/pull/209)
-- [Use gatsby Head to replace react helmet](https://github.com/gagahpangeran/gagahpangeran.com/pull/210)
-- [Use github API to fetch changelog page](https://github.com/gagahpangeran/gagahpangeran.com/pull/213)
